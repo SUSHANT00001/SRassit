@@ -1,0 +1,9 @@
+{
+  "name": "Copy of OmniAssist AI",
+  "description": "A world-class personal assistant powered by Gemini 3 Pro and Flash, capable of solving complex problems, generating images, and real-time voice interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
